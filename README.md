@@ -49,3 +49,15 @@ The goal of this framework is to help organizations:
 - improve operational efficiency
 - support data-driven decision making
 - implement AI responsibly
+
+## Demonstration scope & data handling
+
+This is an independent educational portfolio project. Use fictional scenarios and synthetic inputs only. Do not submit employer or client information, patient or student records, credentials, internal configurations, or nonpublic operational metrics. Do not include sensitive information in issues, pull requests, screenshots, or generated reports.
+
+Examples and modeled results do not represent a real organization's assessment, deployment, or measured outcome. Framework references do not establish certification, endorsement, or verified compliance.
+
+## Applying the framework
+
+Use fictional examples when practicing the assessment, prompts, and templates. Any real organizational application requires appropriate authorization and a separately approved private environment. Keep confidential information out of public repositories, model prompts, contributions, and screenshots.
+
+The implementation phases describe a proposed method, not a completed client deployment or verified productivity outcome. Review the data-handling terms of any AI provider separately.
