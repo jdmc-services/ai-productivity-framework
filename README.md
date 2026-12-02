@@ -14,12 +14,12 @@ This repository brings together readiness assessment materials, productivity pro
 
 | Your Goal | Suggested Starting Point |
 |---|---|
-| Evaluate a potential AI opportunity | Explore the readiness assessment materials. |
-| Improve a documentation or analysis workflow | Review the productivity prompt library. |
-| Establish responsible-use expectations | Examine the governance templates. |
+| Evaluate a potential AI opportunity | Open the [readiness assessment](assessments/ai-readiness-assessment.md) and [questionnaire](assessments/ai-readiness-questionnaire.md). |
+| Improve a documentation or analysis workflow | Review the [business productivity prompts](assessments/prompts/business-productivity-prompts.md). |
+| Establish responsible-use expectations | Examine the [acceptable-use policy starting template](assessments/prompts/governance/ai-acceptable-use-policy.md). |
 | Build professional evidence | Complete the fictional scenario exercise below. |
 
-Review the repository files for available materials. Adapt examples to your learning objective and identify any gaps before relying on them.
+Start with the [operating model](ai-productivity-operating-model.md), then choose one linked resource above. The supplied documents are starting materials; roadmaps, inventories, approved controls and measured outcomes must be created and validated separately. Adapt examples to your learning objective and identify gaps before relying on them.
 
 ## 📦 What You Will Find
 
@@ -151,3 +151,13 @@ Infrastructure · Cybersecurity · Responsible AI · Workforce Development
 💻 [Explore my Technology Portfolio & Learning Lab](https://github.com/jdmc-services)
 
 For professional opportunities, advisory inquiries, educational partnerships, or mentoring, please send me a direct message on LinkedIn.
+
+
+## Connected learning and distinct purpose
+
+This framework explains the adoption method. [Enterprise AI Agent Readiness](https://github.com/jdmc-services/enterprise-ai-agent-readiness) develops a bounded pilot assessment; the [governance scorecard](https://github.com/jdmc-services/ai-governance-scorecard) provides a separate questionnaire demonstration. These are complementary resources, not interchangeable scores or evidence of completed consulting engagements.
+
+- [Technology Fluency: infrastructure through practical AI](https://jdmc-services.github.io/technology-fluency-30-days/)
+- [Build an evidence-based GitHub portfolio](https://jdmc-services.github.io/technology-fluency-30-days/guides/portfolio.html)
+
+All public learning examples must remain synthetic. Private consulting delivery and nonprofit activities have separate purposes, permissions and data boundaries.
